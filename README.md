@@ -1,22 +1,21 @@
-# EARTH UNKNOWN — Prototype 0.1
+# ARRAKIS — A World of Sand & Silence
 
-Atmospheric 3D browser driving exploration prototype.
+An immersive, cinematic, interactive 3D desert world.
 
-## Run locally
-Serve this folder over HTTP (ES modules do not reliably run from file://):
-`python -m http.server 8000`
-Then open http://localhost:8000
+Live at: https://ruisunv-cmyk.github.io/earth-unknown/
 
-## Deploy with GitHub Pages
-1. Create a new public repository named `earth-unknown`.
-2. Upload `index.html` to the repository root.
-3. Open Settings → Pages.
-4. Choose Deploy from a branch → `main` → `/ (root)` → Save.
-5. Visit `https://YOUR-USERNAME.github.io/earth-unknown/`.
+## Experience
+- **01 / THE DUNES** — endless procedural dunes, wind fields, drifting sand, buried relic
+- **02 / THE MONOLITH** — colossal brutalist sandstone gateway and hidden passage
+- **03 / THE STORM** — volumetric dust walls, GPU sand streaks, storm surges
+- **04 / THE SILENCE** — low amber sun, long shadows, shifting light
+- **05 / THE ABYSS** — underground sanctuary, light shafts, resonance
 
 ## Controls
-WASD / arrow keys: drive · Space: brake · C: camera · R: reset · Esc: pause.
-Mobile devices have touch controls.
+- **Scroll** — journey through the five environments
+- **Mouse move / drag** — look around, steer wind
+- **Click / hold** — disturb the sand
+- **Scene selector** — jump to any environment
+- **CINEMATIC / EXPLORATION** mode toggle, sound toggle, fullscreen, quality presets
 
-## Prototype scope
-One Iceland-inspired procedural region, three vehicle presets, first/third-person views, and three discoverable monoliths. Three.js is loaded from jsDelivr; an internet connection is required. This prototype has no backend and needs no paid hosting.
+Built with Next.js 14 (static export), React Three Fiber, Three.js, GLSL, GSAP and Lenis.
